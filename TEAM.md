@@ -1,36 +1,60 @@
 # Team
 
-## Thông tin nhóm
+## Thong tin nhom
 
-- Tên nhóm:
-- Lớp / Level:
-- Repo nhóm: `K5-<Level>-DAY26-<TenNhom>-SequenceTrackingID`
+- Ten nhom: helloworld
+- Lop / Level: L2L3
+- Repo nhom: `K5-L2L3-Lab-Day26-helloworld-Sequence-Tracking-ID`
 
-## Thành viên
+## Thanh vien
 
-Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nhân `1.json`, `2.json`... và khúc frame theo [PHOI_HOP.md](PHOI_HOP.md).
+So thu tu (`STT`) trong bang nay phai khop voi ten tep ca nhan `1.json`, `2.json`... va khuc frame theo [PHOI_HOP.md](PHOI_HOP.md).
 
-| STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
+| STT | Ho ten | MSSV | Email | Khuc (frame) | Vai tro |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | ...    | ...  | ...   | 0–4          | Trưởng nhóm |
-|   2 | ...    | ...  | ...   | 4–9          | Giữ guideline |
-|   3 | ...    | ...  | ...   | 9–15         | Giữ sổ ID |
-|   4 | ...    | ...  | ...   | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
+|   1 | Nguyen Van Tho | 2A202603299 | tho7k7k123a@gmail.com | 0-3 | Truong nhom |
+|   2 | Hau | 2A202603282 | | 3-7 | Giu guideline |
+|   3 | Luong | 2A202603302 | | 7-11 | Giu so ID |
+|   4 | Minh | 2A202603330 | | 11-16 | QC |
+|   5 | Luc (lucpd16) | 2A202603287 | | 16-24 | Kiem huong va kich thuoc |
 
-*(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)*
+## Ca nhan
 
-## Cá nhân
+Moi thanh vien dong thoi tao mot bao cao rieng trong `report/team/` theo dang `MSSV_HoTen.md`.
 
-Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo dạng:
+Danh sach bao cao ca nhan:
+- `report/team/2A202603299_NguyenVanTho.md`
+- `report/team/2A202603282_Hau.md`
+- `report/team/2A202603302_Luong.md`
+- `report/team/2A202603330_Minh.md`
+- `report/team/2A202603287_Luc.md`
 
-```text
-report/team/<MSSV>_<HoTen>.md
-```
+### Nguyen Van Tho - 2A202603299
 
-Ví dụ: `report/team/20241234_NguyenVanAn.md`.
+- **STT & khuc phu trach:** 1, frame 0-3
+- **Vai tro & phan viec cu the:** Truong nhom, quan ly repo, ghep tep, dieu phoi phan cong
+- **Bang chung:** `nop_bai/p1/goc/1.json`, `nop_bai/p2/goc/1.json`, cac dong da ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
 
-### <HoVaTen>-<MSSV>
+### Hau - 2A202603282
 
-- **STT & khúc phụ trách:** ...
-- **Vai trò & phần việc cụ thể:** ...
-- **Bằng chứng:** `nop_bai/p1/goc/<số>.json`, `nop_bai/p2/goc/<số>.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+- **STT & khuc phu trach:** 2, frame 3-7
+- **Vai tro & phan viec cu the:** Giu guideline, ghi nhan cac quyet dinh vao QUYET_DINH.md
+- **Bang chung:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`, cac dong da ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### Luong - 2A202603302
+
+- **STT & khuc phu trach:** 3, frame 7-11
+- **Vai tro & phan viec cu the:** Giu so ID, quan ly SO_ID.csv, cap gid cho cac vat moi
+- **Bang chung:** `nop_bai/p1/goc/3.json`, `nop_bai/p2/goc/3.json`, cac dong da ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### Minh - 2A202603330
+
+- **STT & khuc phu trach:** 4, frame 11-16
+- **Vai tro & phan viec cu the:** QC, kiem tra chat luong, ghi bien ban kiem cheo vao KIEM_CHEO.md
+- **Bang chung:** `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`, cac dong da ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### Luc - 2A202603287
+
+- **STT & khuc phu trach:** 5, frame 16-24
+- **Vai tro & phan viec cu the:** Kiem huong va kich thuoc, ra lech kich thuoc/huong o cac frame goi
+- **Bang chung:** `nop_bai/p1/goc/5.json`, `nop_bai/p2/goc/5.json`, cac dong da ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
